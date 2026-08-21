@@ -17,16 +17,13 @@ Mona's website focuses on practical GitHub guidance backed by official reference
 
 ## Latest GitHub Updates
 
-- **Timestamp fields in GitHub Projects**: Projects now support timestamp field types, letting teams track time-based data like deadlines and SLAs directly in their boards. — GitHub Changelog
-- **Team-level Copilot usage metrics now available via API**: Teams can now query Copilot usage at the team level via the API, making it easier to measure productivity gains across squads. — GitHub Changelog
-- **GitHub Copilot app is now available in technical preview**: A standalone Copilot app is now in technical preview, giving developers a dedicated interface for AI-assisted coding outside the IDE. — GitHub Changelog
-- **Copilot cloud agent supports auto model selection**: The Copilot cloud agent can now automatically pick the best model for each task, reducing manual configuration for agentic workflows. — GitHub Changelog
-- **Start Copilot cloud agent tasks via the REST API**: Developers can now trigger Copilot cloud agent tasks programmatically through the REST API, enabling tighter CI/CD and automation integrations. — GitHub Changelog
-- **Copilot CLI agent in JetBrains IDEs**: JetBrains users now get access to the Copilot CLI agent and a unified sessions view, bringing agentic coding capabilities to IntelliJ, PyCharm, and other JetBrains tools. — GitHub Changelog
-- **Cross-org Dependabot access for internal repositories**: Dependabot can now access internal repositories across organizations, simplifying dependency management in enterprise monorepo setups. — GitHub Changelog
-- **Create repositories on the go with GitHub Mobile**: GitHub Mobile now lets you create new repositories directly from your phone, so you can capture ideas and start projects anywhere. — GitHub Changelog
-- **GitHub Copilot individual plans — flex allotments and new Max plan**: GitHub is introducing flex allotments for Pro and Pro+ plans and launching a new Max plan, giving individual developers more flexible AI usage options. — GitHub Blog
-- **Improving token efficiency in GitHub Agentic Workflows**: A deep-dive on how GitHub reduced token consumption in agentic workflows, a practical read for teams building or optimizing their own AI automations. — GitHub Blog
-- **How to review agent pull requests**: A practical guide on reviewing AI-generated PRs, covering what to look for and how to stay in control of agentic code changes. — GitHub Blog
-- **GitHub Weekly Comment Sync (community workflow)**: A community agentic workflow that automatically finds stale code comments or README snippets, syncs them, and opens a draft PR with text-only updates on a schedule. — Awesome Copilot Workflows
-- **GitHub Relevance Check slash command (community workflow)**: A slash-command workflow powered by Copilot that evaluates whether an issue or pull request is still relevant, helping maintainers keep backlogs clean. — Awesome Copilot Workflows
+- **Pinning saved views to the repository issues sidebar is GA**: You can now pin saved project views and milestones directly to the repository issues sidebar, making it faster to navigate frequently used filters. — GitHub Changelog
+- **Code scanning adds a mitigated alert dismissal reason**: Developers can now mark code scanning alerts as "mitigated" with a dedicated dismissal reason, giving teams a clearer audit trail for risk decisions. — GitHub Changelog
+- **CodeQL 2.26.3 improves GitHub Actions queries and JavaScript modeling**: The latest CodeQL release sharpens detection accuracy for GitHub Actions workflows and improves JavaScript data-flow modeling, reducing false positives. — GitHub Changelog
+- **Enterprise managed settings in GitHub Copilot for JetBrains**: JetBrains IDE users in enterprise organizations can now have Copilot settings centrally managed, simplifying compliance and standardization across teams. — GitHub Changelog
+- **Credential revocation and deauthorization by token type**: GitHub now lets admins revoke or deauthorize credentials filtered by token type, making incident response and token hygiene faster to manage. — GitHub Changelog
+- **Grok 4.6 is now available in GitHub Copilot**: xAI's Grok 4.6 model is now selectable in GitHub Copilot, expanding the roster of AI models developers can use for code completion and chat. — GitHub Changelog
+- **Multiple redirect URIs and token refresh for OAuth apps**: OAuth apps can now register multiple redirect URIs and refresh tokens, enabling more flexible and secure authorization flows for developer tooling. — GitHub Changelog
+- **How canvases make agentic workflows visible, steerable, and cost-efficient**: GitHub explains how Copilot canvases surface intermediate agent reasoning so developers can steer tasks mid-flight and cut unnecessary token usage. — GitHub Blog
+- **How to bring your software delivery workflow into GitHub with agent apps**: A practical walkthrough on building agent apps that automate stages of software delivery directly inside GitHub. — GitHub Blog
+- **The August 17 outage, and the work ahead**: GitHub's transparent post-mortem on the August 17 incident, with details on what failed and the reliability investments planned to prevent recurrence. — GitHub Blog
